@@ -1,0 +1,18 @@
+# Prone build/binary outputs
+build/
+bin/
+*.o
+*.exe
+*.out
+
+# Globally block IDE caching and debugging symbols anywhere in the tree
+**/.idea/
+**/.vscode/
+**/*.dSYM/
+.DS_Store
+
+# Caches and data from clang
+.cache/
+
+# Generated compile database (symlinks into build/)
+compile_commands.json
