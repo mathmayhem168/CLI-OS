@@ -16,3 +16,6 @@ bin/
 
 # Generated compile database (symlinks into build/)
 compile_commands.json
+
+# Claude data
+.claude/
